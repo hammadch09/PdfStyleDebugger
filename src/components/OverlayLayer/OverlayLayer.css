@@ -1,0 +1,42 @@
+.overlay-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.overlay-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.overlay-bbox {
+  position: absolute;
+  border: 2px solid hsl(var(--primary));
+  background: hsl(var(--primary) / 0.1);
+  pointer-events: auto;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.overlay-bbox:hover {
+  border-color: hsl(var(--primary) / 0.8);
+  background: hsl(var(--primary) / 0.2);
+  z-index: 11;
+  transform: scale(1.02);
+}
+
+.overlay-bbox.selected {
+  border-color: hsl(var(--accent));
+  background: hsl(var(--accent) / 0.2);
+  z-index: 12;
+}
+

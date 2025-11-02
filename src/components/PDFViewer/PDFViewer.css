@@ -1,0 +1,41 @@
+.pdf-viewer-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: hsl(var(--muted));
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-viewer-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+}
+
+.pdf-canvas {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  background: white;
+  border-radius: 0.25rem;
+}
+
+.pdf-viewer-placeholder,
+.pdf-viewer-loading,
+.pdf-viewer-error {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: hsl(var(--muted-foreground));
+  text-align: center;
+}
+
+.pdf-viewer-error {
+  color: hsl(var(--destructive));
+}
+
